@@ -6,8 +6,9 @@ An AI-powered Customer Support Ticket Management System built using Django REST 
 
 ## 📖 Overview
 
-AI HelpDesk is a smart complaint management platform that allows customers to create support tickets and receive AI-generated categorization and response suggestions. Administrators can manage tickets, monitor complaint statistics, and update ticket statuses through a dedicated admin dashboard.
-
+AI HelpDesk is designed to simplify customer support operations by combining traditional ticket management with Large Language Model (LLM) capabilities.
+Customers can register, log in, create support tickets, and track their status. Administrators can manage customer complaints, monitor ticket statistics, and update ticket statuses through an admin dashboard.
+The system uses the Groq API with the Llama 3.3 70B Versatile model to analyze ticket descriptions and generate AI-assisted suggestions.
 ---
 
 ## ✨ Features
